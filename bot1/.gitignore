@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.env
+.env.*
+.env.local
+
+# Editor settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs and data outputs
+*.log
+*.csv
+*.parquet
+*.pickle
+*.pkl
+
+# System files
+.DS_Store
+Thumbs.db
